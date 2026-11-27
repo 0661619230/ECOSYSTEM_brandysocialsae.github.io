@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Brandysocialsae Agency",
+  "short_name": "Brandysocialsae",
+  "description": "Brandysocialsae Agency's creative portfolio and services.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#050608",
+  "theme_color": "#050608",
+  "icons": [
+    {
+      "src": "/icons/brandysocialsae.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/brandysocialsae.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
