@@ -27,7 +27,6 @@ import LanguageShowcase from './components/LanguageShowcase';
 import TimelineVideo from './components/TimelineVideo';
 import TimelinePage from './TimelinePage';
 import ProtectedUsersPage from './protectedUSERS_root_path_secure/ProtectedUsersPage';
-import { PUBLIC_PLAYLIST } from './music/playlist';
 
 const ThreeBackground = lazy(() => import('./components/ThreeBackground'));
 
@@ -64,7 +63,7 @@ function EcoHeader({
           <a href="/about.html">About</a>
           <a href="/timeline.html">Timeline</a>
           <a href="/#languages">Languages</a>
-          <a href={PUBLIC_PLAYLIST.length ? '/#listen' : '/#listen-section'}>Listen</a>
+          <a href="/#listen">Listen</a>
         </nav>
       </div>
       <div className="header-side header-side-right">
@@ -91,7 +90,7 @@ function EcoLeftSidebar({ open, onClose }: { open: boolean; onClose: () => void 
             <a href="/about.html" className="sidebar-link"><Info size={18} /><span>About</span></a>
             <a href="/timeline.html" className="sidebar-link"><Clock3 size={18} /><span>Work timeline</span></a>
             <a href="/#languages" className="sidebar-link"><Code2 size={18} /><span>Languages &amp; starters</span></a>
-            <a href={PUBLIC_PLAYLIST.length ? '/#listen' : '/#listen-section'} className="sidebar-link"><ListMusic size={18} /><span>Music library</span></a>
+            <a href="/#listen" className="sidebar-link"><ListMusic size={18} /><span>Music library</span></a>
             <div className="sidebar-divider" />
             <a href={SOURCE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><ArrowUpRight size={18} /><span>Portfolio source</span></a>
             <a href={PROFILE_URL} className="sidebar-link" target="_blank" rel="noreferrer"><Github size={18} /><span>GitHub profile</span></a>
@@ -135,7 +134,7 @@ function EcoRightSidebar({
           </section>
           <section className="settings-section">
             <h3>Your music</h3>
-            <a className="setting-action" href={PUBLIC_PLAYLIST.length ? '/#listen' : '/#listen-section'}><AudioLines size={17} /><span>Open your music library</span><ChevronRight size={15} /></a>
+            <a className="setting-action" href="/#listen"><AudioLines size={17} /><span>Open your music library</span><ChevronRight size={15} /></a>
             <p className="settings-note">Private tracks and saved links stay in this browser on this device. They are never uploaded by this site.</p>
           </section>
           <section className="settings-section">
@@ -151,6 +150,19 @@ function EcoRightSidebar({
 }
 
 function HomePage() {
+  const [isAvatarOpen, setIsAvatarOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isAvatarOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setIsAvatarOpen(false);
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isAvatarOpen]);
+
   return (
     <main id="main" className="page-main" tabIndex={-1}>
       <section className="hero-section">
@@ -158,6 +170,18 @@ function HomePage() {
           <p className="eyebrow">CREATIVE STRATEGY · SOCIAL MEDIA · BRAND STORYTELLING</p>
           <div className="hero-heading-row">
             <h1>Good ideas deserve <span className="gradient-text">great stories.</span></h1>
+            <button
+              className="hero-avatar-button"
+              type="button"
+              onClick={() => setIsAvatarOpen(true)}
+              aria-label="Enlarge the Brandysocialsae avatar"
+            >
+              <img
+                className="hero-avatar"
+                src="/assets/avatar-placeholder.svg"
+                alt="Brandysocialsae Agency monogram avatar"
+              />
+            </button>
           </div>
           <p className="hero-subtitle">Brandysocialsae Agency helps brands build a thoughtful, consistent digital presence through creative content and social media.</p>
           <div className="hero-actions">
@@ -167,6 +191,28 @@ function HomePage() {
           <p className="hero-caption">Clear strategy · thoughtful content · lasting connection</p>
         </div>
       </section>
+      {isAvatarOpen && (
+        <div
+          className="avatar-lightbox"
+          role="presentation"
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setIsAvatarOpen(false);
+          }}
+        >
+          <div className="avatar-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Brandysocialsae avatar">
+            <button
+              className="avatar-lightbox-close"
+              type="button"
+              onClick={() => setIsAvatarOpen(false)}
+              aria-label="Close enlarged avatar"
+              autoFocus
+            >
+              <X size={24} />
+            </button>
+            <img src="/assets/avatar-placeholder.svg" alt="Brandysocialsae Agency monogram avatar" />
+          </div>
+        </div>
+      )}
 
       <section className="content-section intro-section" id="ecosystem">
         <div className="section-heading"><span className="eyebrow">THE APPROACH</span><h2>People first. Stories with purpose.</h2><p>We help brands bring their story to life with thoughtful content, a clear voice, and a consistent social presence.</p></div>
@@ -189,15 +235,9 @@ function HomePage() {
         <div className="listen-card">
           <span className="eyebrow">A LITTLE SPACE TO LISTEN</span>
           <h2 id="listen-heading">Press play. Make yourself at home.</h2>
-          {PUBLIC_PLAYLIST.length ? (
-            <>
-              <p>Add audio files from your device or save audio links in your private browser library. You can also add public tracks to the shared playlist in <code>src/music/playlist.ts</code>.</p>
-              <a className="primary-button" href="#listen">Open music player <AudioLines size={16} /></a>
-              <p className="privacy-caption">Your private library stays on this device. Playback resumes after you press Play again.</p>
-            </>
-          ) : (
-            <p>Add a track you have permission to publish to <code>src/music/playlist.ts</code>. The footer player will appear after the playlist is configured.</p>
-          )}
+          <p>Upload audio files or save audio links in your private browser library, then pair this site with another client to share tracks and playback controls. Public tracks you have permission to publish can be added in <code>src/music/playlist.ts</code>.</p>
+          <a className="primary-button" href="#listen">Open music player <AudioLines size={16} /></a>
+          <p className="privacy-caption">Tracks stay on this device unless you pair a shared music room. Browsers may require a tap before audio can start or resume.</p>
         </div>
       </section>
 

@@ -1,41 +1,82 @@
 # Brandysocialsae Agency
 
-A creative-agency website starter for Brandysocialsae Agency. It reuses the
-source project's interface and application code while leaving personal photos,
-social links, music, and portfolio media out of this copy.
+<p align="center">
+  <img src="public/assets/avatar-placeholder.svg" width="220" alt="Brandysocialsae Agency monogram avatar" />
+</p>
 
-The agency description and contact details are placeholders. Replace them with
-approved business information before publishing.
+<p align="center">
+  <a href="https://github.com/brandysocialsae">GitHub</a> ·
+  <a href="https://github.com/brandysocialsae/brandysocialsae.github.io">Repository</a>
+</p>
+
+Brandysocialsae Agency is a creative studio portfolio focused on content
+creation, social media management, and human-first brand storytelling. The
+avatar in this repository is an editable monogram placeholder; replace it with
+approved Brandysocialsae artwork in `public/assets/avatar-placeholder.svg`.
+
+## What’s here
+
+- **Agency profile** — responsive home and about pages with the Brandysocialsae
+  identity and profile links.
+- **Work timeline** — a home for approved project highlights and media.
+- **Music player** — play public tracks, save audio files or links privately,
+  and optionally pair this client with other ECO-SYS sites to share tracks and
+  playback controls.
+- **Installable site** — a progressive web app with an offline app shell.
+- **Language showcase** — starter examples in eight programming and markup
+  languages.
+- **Optional API** — GitHub OAuth and protected-user features, configured
+  separately from the public site.
 
 ## Run locally
 
 ```powershell
-npm install
+npm ci
 npm run dev
 ```
 
-Create a production build with `npm run build`.
+Create a production build with `npm run build`. To run the optional API, copy
+`api/.env.example` to `api/.env`, configure the required values, then run:
 
-The optional API is in `api/`. Its OAuth and database credentials must be
-configured through environment variables; never commit secrets.
+```powershell
+npm ci --prefix api
+npm --prefix api run dev
+```
 
-## Project language profile
+Do not put credentials in frontend variables or commit local `.env` files.
 
-The starter code includes examples in several languages:
+## Music privacy
+
+Without pairing, audio files, saved URLs, and playback preferences stay in the
+visitor’s browser. Pairing shares saved audio links and uploads imported audio
+files to the configured music relay so other paired clients can play them.
+Treat pairing codes like private access links; only pair with devices and
+people you trust. Add a public track only when you have permission to publish
+it in `src/music/playlist.ts`.
+
+## Avatar and media
+
+The home page displays a Brandysocialsae monogram avatar that opens in an
+enlarged preview. Replace the SVG with approved agency artwork to personalize
+it. Add only media approved for public display to this site.
+
+## Language showcase
 
 <!-- language-metrics:start -->
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
 | 🦀 Rust | 12.5% | 1.3% | 1 | `.rs` | [Open](./starters/rust/README.md) |
 | 🐹 Go | 12.5% | 1.2% | 2 | `.go` | [Open](./starters/go/README.md) |
-| 🐍 Python | 12.5% | 2.7% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 63.7% | 26 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| 🐍 Python | 12.5% | 2.6% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 63.9% | 26 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
 | ⚡ JavaScript | 12.5% | 1.2% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
 | 🗃️ SQL | 12.5% | 0.9% | 5 | `.sql` | [Open](./starters/sql/README.md) |
-| 🎨 CSS | 12.5% | 28.1% | 4 | `.css` | [Open](./starters/css/README.md) |
+| 🎨 CSS | 12.5% | 28.0% | 4 | `.css` | [Open](./starters/css/README.md) |
 | 🌐 HTML | 12.5% | 0.9% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
-## License
+## License and security
 
-See [LICENSE.md](./LICENSE.md) for the MIT license and upstream attribution.
+The project is available under the MIT License; see [LICENSE.md](./LICENSE.md)
+for the original upstream attribution and Brandysocialsae contributions. See
+[SECURITY.md](./SECURITY.md) for reporting and deployment guidance.
