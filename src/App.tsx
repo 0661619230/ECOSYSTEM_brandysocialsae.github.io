@@ -193,7 +193,11 @@ function HomePage() {
           <p className="hero-caption">Clear strategy · thoughtful content · lasting connection</p>
         </div>
       </section>
-      <ContributionWeekEmbed site="brandysocialsae" />
+      <ContributionWeekEmbed
+        site="brandysocialsae"
+        repository="brandysocialsae/brandysocialsae.github.io"
+        branch="main"
+      />
       {isAvatarOpen && (
         <div
           className="avatar-lightbox"
