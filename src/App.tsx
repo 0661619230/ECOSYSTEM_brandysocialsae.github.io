@@ -22,6 +22,7 @@ import {
   X,
 } from 'lucide-react';
 import MusicPlayer from './components/MusicPlayer';
+import ContributionWeekEmbed from './components/ContributionWeekEmbed';
 import PwaInstallButton from './components/PwaInstallButton';
 import LanguageShowcase from './components/LanguageShowcase';
 import TimelineVideo from './components/TimelineVideo';
@@ -192,6 +193,7 @@ function HomePage() {
           <p className="hero-caption">Clear strategy · thoughtful content · lasting connection</p>
         </div>
       </section>
+      <ContributionWeekEmbed site="brandysocialsae" />
       {isAvatarOpen && (
         <div
           className="avatar-lightbox"
