@@ -169,7 +169,7 @@ function HomePage() {
         <div className="hero-content">
           <p className="eyebrow">CREATIVE STRATEGY · SOCIAL MEDIA · BRAND STORYTELLING</p>
           <div className="hero-heading-row">
-            <h1>Good ideas deserve <span className="gradient-text">great stories.</span></h1>
+            <h1>Hi, I’m <span>Brandy Social SAE.</span><br /><span className="gradient-text">I create thoughtful brand stories.</span></h1>
             <button
               className="hero-avatar-button"
               type="button"
@@ -187,6 +187,7 @@ function HomePage() {
           <div className="hero-actions">
             <a className="primary-button" href="/about.html">Meet the agency <ArrowUpRight size={16} /></a>
             <a className="secondary-button" href={PROFILE_URL} target="_blank" rel="noreferrer"><Github size={16} /> Visit on GitHub <ArrowUpRight size={15} /></a>
+            <a className="secondary-button" href="#listen"><AudioLines size={16} /> Listen with me</a>
           </div>
           <p className="hero-caption">Clear strategy · thoughtful content · lasting connection</p>
         </div>
