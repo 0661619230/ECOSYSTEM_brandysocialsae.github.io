@@ -14,6 +14,16 @@ creation, social media management, and human-first brand storytelling. The
 avatar in this repository is an editable monogram placeholder; replace it with
 approved Brandysocialsae artwork in `public/assets/avatar-placeholder.svg`.
 
+## GitHub contribution activity
+
+<div align="center">
+  <a href="https://github.com/brandysocialsae">
+    <img src="public/assets/github-contribution-stats.svg" width="760" alt="Daily GitHub contribution activity for brandysocialsae" />
+  </a>
+</div>
+
+The chart is generated from GitHub's contribution calendar and refreshed daily.
+
 ## What’s here
 
 - **Agency profile** — responsive home and about pages with the Brandysocialsae
