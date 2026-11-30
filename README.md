@@ -28,6 +28,8 @@ The chart is generated from GitHub's contribution calendar and refreshed daily.
 
 - **Agency profile** — responsive home and about pages with the Brandysocialsae
   identity and profile links.
+- **Stories** — responsive article and category pages for brand storytelling
+  and thoughtful content planning.
 - **Work timeline** — a home for approved project highlights and media.
 - **Music player** — play public tracks, save audio files or links privately,
   and optionally pair this client with other ECO-SYS sites to share tracks and
@@ -75,14 +77,14 @@ it. Add only media approved for public display to this site.
 <!-- language-metrics:start -->
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
-| 🦀 Rust | 12.5% | 1.2% | 1 | `.rs` | [Open](./starters/rust/README.md) |
-| 🐹 Go | 12.5% | 1.0% | 2 | `.go` | [Open](./starters/go/README.md) |
-| 🐍 Python | 12.5% | 2.3% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 63.2% | 27 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
-| ⚡ JavaScript | 12.5% | 1.0% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🦀 Rust | 12.5% | 1.0% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🐹 Go | 12.5% | 0.9% | 2 | `.go` | [Open](./starters/go/README.md) |
+| 🐍 Python | 12.5% | 2.1% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 61.8% | 30 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 0.9% | 4 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
 | 🗃️ SQL | 12.5% | 0.8% | 5 | `.sql` | [Open](./starters/sql/README.md) |
-| 🎨 CSS | 12.5% | 29.7% | 4 | `.css` | [Open](./starters/css/README.md) |
-| 🌐 HTML | 12.5% | 0.8% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+| 🎨 CSS | 12.5% | 31.8% | 5 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.7% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
 ## License and security
