@@ -1,6 +1,10 @@
 # Brandysocialsae Agency
 
 <p align="center">
+  <img src="public/assets/readme-banner.png" width="100%" alt="Brandysocialsae Agency: Brandysocialsae Agency is a creative studio portfolio focused on content creation, social media…" />
+</p>
+
+<p align="center">
   <img src="public/assets/avatar-placeholder.svg" width="220" alt="Brandysocialsae Agency monogram avatar" />
 </p>
 
