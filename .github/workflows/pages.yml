@@ -19,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment:
+      name: VITE_API_BASE_URL
     timeout-minutes: 20
     permissions:
       contents: read
