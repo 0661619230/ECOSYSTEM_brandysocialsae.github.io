@@ -561,3 +561,45 @@
     min-height: min(910px, calc(100dvh - var(--header-total-height) - var(--footer-total-height) - var(--hero-padding-top) - var(--hero-padding-bottom)));
   }
 }
+
+@media (max-width: 620px) {
+  :root { --footer-height: 4.75rem; }
+  .eco-footer {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    justify-content: stretch;
+    gap: 0;
+    padding: 0.3rem 0.55rem env(safe-area-inset-bottom, 0px);
+  }
+  .footer-license, .footer-meta, .footer-github-link { display: none; }
+  .music-player {
+    display: grid;
+    grid-column: 1;
+    grid-row: 1;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    align-content: center;
+    align-items: center;
+    justify-self: stretch;
+    justify-content: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 0.15rem 0.45rem;
+  }
+  .now-playing {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .player-controls { grid-column: 2; grid-row: 1; justify-self: end; }
+  .volume-control { grid-column: 1; grid-row: 2; justify-self: start; }
+  .player-progress {
+    display: block;
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    min-width: 1.5rem;
+  }
+}
