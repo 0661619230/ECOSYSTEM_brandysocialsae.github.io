@@ -37,6 +37,8 @@ The protected-users HTML/JavaScript is necessarily public because the frontend i
 - Set the GitHub OAuth App callback URL to the API callback endpoint, for example `https://api.example.com/auth/github/callback`.
 - For PostgreSQL, set `DATABASE_URL` to a PostgreSQL connection string and run `npm --prefix api run db:migrate:postgres`. MongoDB uses `npm --prefix api run db:push:mongodb`.
 
+The deployed GitHub sign-in Worker is configured separately in `api/auth-worker/wrangler.jsonc` and stores its protected-user profiles in its bound Cloudflare D1 database. Changing that Worker database is not needed to sign in with a different GitHub account; the account is selected during GitHub OAuth and must be included in `ALLOWED_GITHUB_LOGINS`.
+
 Production sign-in uses secure cross-site cookies when the frontend and API are on different sites. Some browsers restrict third-party cookies, so a custom frontend/API domain arrangement under the same site is more reliable than unrelated domains.
 
 ## Endpoints
