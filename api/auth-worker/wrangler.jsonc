@@ -19,7 +19,7 @@
     "FRONTEND_URL": "https://brandysocialsae.github.io",
     "FRONTEND_URLS": "https://brandysocialsae.github.io/protectedUSERS_root_path_secure/,https://brandysocialsae-github-io.simogalagxy551.workers.dev/protectedUSERS_root_path_secure/",
     "ALLOWED_ORIGINS": "https://brandysocialsae.github.io,https://brandysocialsae-github-io.simogalagxy551.workers.dev",
-    "ALLOWED_GITHUB_LOGINS": "brandysocialsae,simoouahbiGHALINOA",
+    "ALLOWED_GITHUB_LOGINS": "brandysocialsae,KhadijaChahmoud",
     "GITHUB_CLIENT_ID": "Ov23liNx37nBazBE8Y0j",
     "GITHUB_CALLBACK_URL": "https://brandysocialsae-auth.simogalagxy551.workers.dev/auth/github/callback"
   }
