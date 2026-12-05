@@ -1,3 +1,4 @@
+import SocialFollowWidget from './components/SocialFollowWidget';
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { ECO_STORAGE_KEYS, readEcoCookie, setEcoCookie, writeSessionPreference } from './clientStorage';
 import {
@@ -194,6 +195,7 @@ function HomePage() {
           </div>
           <p className="hero-subtitle">Brandysocialsae Agency helps brands build a thoughtful, consistent digital presence through creative content and social media.</p>
           <div className="hero-actions">
+            <SocialFollowWidget />
             <a className="primary-button logo-button" href="/about.html"><ThemeModeIcon /> Meet the agency <ArrowUpRight size={16} /></a>
             <a className="secondary-button" href={PROFILE_URL} target="_blank" rel="noreferrer"><Github size={16} /> Visit on GitHub <ArrowUpRight size={15} /></a>
             <a className="secondary-button" href="#listen" onClick={(event) => {

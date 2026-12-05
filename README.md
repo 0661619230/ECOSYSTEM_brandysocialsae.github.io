@@ -81,14 +81,14 @@ it. Add only media approved for public display to this site.
 <!-- language-metrics:start -->
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
 |----------|---------------------|-----------------------|-------|------------|---------|
-| 🦀 Rust | 12.5% | 0.9% | 1 | `.rs` | [Open](./starters/rust/README.md) |
+| 🦀 Rust | 12.5% | 0.8% | 1 | `.rs` | [Open](./starters/rust/README.md) |
 | 🐹 Go | 12.5% | 0.8% | 2 | `.go` | [Open](./starters/go/README.md) |
-| 🐍 Python | 12.5% | 1.9% | 4 | `.py` | [Open](./starters/python/README.md) |
-| 🔷 TypeScript | 12.5% | 55.3% | 30 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
-| ⚡ JavaScript | 12.5% | 10.5% | 6 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
+| 🐍 Python | 12.5% | 1.8% | 4 | `.py` | [Open](./starters/python/README.md) |
+| 🔷 TypeScript | 12.5% | 55.7% | 31 | `.ts, .tsx` | [Open](./starters/typescript/README.md) |
+| ⚡ JavaScript | 12.5% | 10.0% | 6 | `.js, .mjs, .cjs` | [Open](./starters/javascript/README.md) |
 | 🗃️ SQL | 12.5% | 1.0% | 6 | `.sql` | [Open](./starters/sql/README.md) |
-| 🎨 CSS | 12.5% | 28.9% | 5 | `.css` | [Open](./starters/css/README.md) |
-| 🌐 HTML | 12.5% | 0.7% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
+| 🎨 CSS | 12.5% | 29.3% | 6 | `.css` | [Open](./starters/css/README.md) |
+| 🌐 HTML | 12.5% | 0.6% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
 ## License and security
@@ -96,3 +96,6 @@ it. Add only media approved for public display to this site.
 The project is available under the MIT License; see [LICENSE.md](./LICENSE.md)
 for the original upstream attribution and Brandysocialsae contributions. See
 [SECURITY.md](./SECURITY.md) for reporting and deployment guidance.
+
+
+
